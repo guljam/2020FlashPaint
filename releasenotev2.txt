@@ -1,3 +1,7 @@
+FOFO Paint 30.0.3
+
+- Tegaki 또는 drawr 팔레트를 쓰던 상태로 앱을 다시 켜면 펜 색이 고른 색 대신 기본 색(빨강 또는 검정)으로 바뀌던 문제를 고쳤습니다.
+
 FOFO Paint 30.0.2
 
 - 참조 레이어를 비운 뒤 올가미로 선택 영역을 참조 레이어로 보내면 참조 레이어 메뉴 버튼이 계속 비활성 상태로 남던 문제를 고쳤습니다.
@@ -50,6 +54,10 @@ FOFO Paint 30.0.0
 - 저장 결과와 오류를 화면의 메시지 상자로 알려주고, 오류가 나면 기록 파일을 남깁니다.
 - 새 버전이 나오면 알려주고 다운로드 페이지를 엽니다. (자동 설치 기능은 없어졌습니다)
 
+
+FOFO Paint 30.0.3
+
+- Fixed the pen color resetting to a default color (red or black) instead of the selected color when the app was restarted with the Tegaki or drawr palette active.
 
 FOFO Paint 30.0.2
 

@@ -1,3 +1,11 @@
+FOFO Paint 30.1.1
+
+- 맨 처음까지 undo한 뒤 undo를 한 번 더 누르고 redo한 다음 그리면 첫 작업이 리플레이에서 사라지던 문제를 고쳤습니다.
+- 오래된 작업까지 undo할 때 한 번에 두 단계가 되돌아가던 문제를 고쳤습니다.
+- undo한 상태에서 리플레이 앞부분을 자르면 되돌린 작업이 다시 나타나던 문제를 고쳤습니다.
+- undo한 뒤 리플레이 모드에서 이전 단계를 누르면 앞으로 이동하던 문제를 고쳤습니다.
+- 레이어 합치기와 undo를 섞어 쓰면 리플레이가 실제 그림과 달라지거나, 일부 획의 그리는 속도가 기록되지 않던 문제를 고쳤습니다.
+
 FOFO Paint 30.1.0
 
 - 올가미 기능을 개선했습니다. 올가미로 그린 영역이 선택으로 남아 그 안에만 그릴 수 있고, 올가미를 그리는 중에 undo/redo로 선을 되돌리거나 다시 이을 수 있습니다. 선택 기능을 쓴 *.fofo 파일은 30.0.3 이하 버전에서 열 수 없습니다.
@@ -59,6 +67,14 @@ FOFO Paint 30.0.0
 - 저장 결과와 오류를 화면의 메시지 상자로 알려주고, 오류가 나면 기록 파일을 남깁니다.
 - 새 버전이 나오면 알려주고 다운로드 페이지를 엽니다. (자동 설치 기능은 없어졌습니다)
 
+
+FOFO Paint 30.1.1
+
+- Fixed the first action disappearing from the replay when you undid everything, pressed undo once more, pressed redo, and then drew.
+- Fixed a single undo sometimes going back two steps when undoing far into older work.
+- Fixed undone actions coming back when you cut the beginning of the replay after undoing.
+- Fixed the previous step button in replay mode moving forward after an undo.
+- Fixed the replay differing from the actual drawing after combining layer merge with undo, and the drawing speed of some strokes not being recorded.
 
 FOFO Paint 30.1.0
 

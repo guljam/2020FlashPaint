@@ -6,22 +6,37 @@ FOFO Paint 30.1.1
 - undo한 뒤 리플레이 모드에서 이전 단계를 누르면 앞으로 이동하던 문제를 고쳤습니다.
 - 레이어 합치기와 undo를 섞어 쓰면 리플레이가 실제 그림과 달라지거나, 일부 획의 그리는 속도가 기록되지 않던 문제를 고쳤습니다.
 
+- Fixed the first action disappearing from the replay when you undid everything, pressed undo once more, pressed redo, and then drew.
+- Fixed a single undo sometimes going back two steps when undoing far into older work.
+- Fixed undone actions coming back when you cut the beginning of the replay after undoing.
+- Fixed the previous step button in replay mode moving forward after an undo.
+- Fixed the replay differing from the actual drawing after combining layer merge with undo, and the drawing speed of some strokes not being recorded.
+
 FOFO Paint 30.1.0
 
 - 올가미 기능을 개선했습니다. 올가미로 그린 영역이 선택으로 남아 그 안에만 그릴 수 있고, 올가미를 그리는 중에 undo/redo로 선을 되돌리거나 다시 이을 수 있습니다. 선택 기능을 쓴 *.fofo 파일은 30.0.3 이하 버전에서 열 수 없습니다.
 - 사용 설명서의 내용과 그림을 새로 갱신했습니다.
 
+- Improved the lasso tool. The lassoed area now stays selected so you can draw only inside it, and you can undo/redo the line while drawing a lasso. *.fofo files that use selections cannot be opened in version 30.0.3 or older.
+- Updated the text and images in the user manual.
+
 FOFO Paint 30.0.3
 
 - Tegaki 또는 drawr 팔레트를 쓰던 상태로 앱을 다시 켜면 펜 색이 고른 색 대신 기본 색(빨강 또는 검정)으로 바뀌던 문제를 고쳤습니다.
+
+- Fixed the pen color resetting to a default color (red or black) instead of the selected color when the app was restarted with the Tegaki or drawr palette active.
 
 FOFO Paint 30.0.2
 
 - 참조 레이어를 비운 뒤 올가미로 선택 영역을 참조 레이어로 보내면 참조 레이어 메뉴 버튼이 계속 비활성 상태로 남던 문제를 고쳤습니다.
 
+- Fixed the reference layer menu buttons staying disabled after sending a lasso selection to a cleared reference layer.
+
 FOFO Paint 30.0.1
 
 - 사용 설명서를 새로 정리했습니다. 이번 버전에서 바뀐 기능에 맞게 내용을 고치고, 읽기 쉽게 디자인을 다듬었습니다. (정보 창의 설명서 버튼으로 열 수 있습니다)
+
+- The user manual has been rewritten to match the current features, with a cleaner, easier-to-read design. (Open it from the manual button in the About window)
 
 FOFO Paint 30.0.0
 
@@ -67,31 +82,6 @@ FOFO Paint 30.0.0
 - 저장 결과와 오류를 화면의 메시지 상자로 알려주고, 오류가 나면 기록 파일을 남깁니다.
 - 새 버전이 나오면 알려주고 다운로드 페이지를 엽니다. (자동 설치 기능은 없어졌습니다)
 
-
-FOFO Paint 30.1.1
-
-- Fixed the first action disappearing from the replay when you undid everything, pressed undo once more, pressed redo, and then drew.
-- Fixed a single undo sometimes going back two steps when undoing far into older work.
-- Fixed undone actions coming back when you cut the beginning of the replay after undoing.
-- Fixed the previous step button in replay mode moving forward after an undo.
-- Fixed the replay differing from the actual drawing after combining layer merge with undo, and the drawing speed of some strokes not being recorded.
-
-FOFO Paint 30.1.0
-
-- Improved the lasso tool. The lassoed area now stays selected so you can draw only inside it, and you can undo/redo the line while drawing a lasso. *.fofo files that use selections cannot be opened in version 30.0.3 or older.
-- Updated the text and images in the user manual.
-
-FOFO Paint 30.0.3
-
-- Fixed the pen color resetting to a default color (red or black) instead of the selected color when the app was restarted with the Tegaki or drawr palette active.
-
-FOFO Paint 30.0.2
-
-- Fixed the reference layer menu buttons staying disabled after sending a lasso selection to a cleared reference layer.
-
-FOFO Paint 30.0.1
-
-- The user manual has been rewritten to match the current features, with a cleaner, easier-to-read design. (Open it from the manual button in the About window)
 
 FOFO Paint 30.0.0
 
